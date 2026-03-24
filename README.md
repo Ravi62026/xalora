@@ -2,8 +2,6 @@
 
 <img src="https://xalora.one/logo_xalora.png" alt="Xalora Logo" width="120" />
 
-# Xalora
-
 ### AI-Powered Placement & Interview Platform
 
 **From Hello World to Your Dream Job - All in One Platform**
